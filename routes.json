@@ -1,0 +1,1366 @@
+{
+  "LUJ101": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LEPA"
+  },
+  "LUJ102": {
+    "dep_icao": "LEPA",
+    "arr_icao": "EGCC"
+  },
+  "LUJ103": {
+    "dep_icao": "EGCC",
+    "arr_icao": "OMDB"
+  },
+  "LUJ104": {
+    "dep_icao": "OMDB",
+    "arr_icao": "EGCC"
+  },
+  "LUJ105": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LGAV"
+  },
+  "LUJ106": {
+    "dep_icao": "LGAV",
+    "arr_icao": "EGCC"
+  },
+  "LUJ107": {
+    "dep_icao": "EGCC",
+    "arr_icao": "TNCM"
+  },
+  "LUJ108": {
+    "dep_icao": "TNCM",
+    "arr_icao": "EGCC"
+  },
+  "LUJ109": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LIRF"
+  },
+  "LUJ110": {
+    "dep_icao": "LIRF",
+    "arr_icao": "EGCC"
+  },
+  "LUJ111": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LICJ"
+  },
+  "LUJ112": {
+    "dep_icao": "LICJ",
+    "arr_icao": "EGCC"
+  },
+  "LUJ113": {
+    "dep_icao": "EGCC",
+    "arr_icao": "OTHH"
+  },
+  "LUJ114": {
+    "dep_icao": "OTHH",
+    "arr_icao": "EGCC"
+  },
+  "LUJ115": {
+    "dep_icao": "EGCC",
+    "arr_icao": "KMIA"
+  },
+  "LUJ116": {
+    "dep_icao": "KMIA",
+    "arr_icao": "EGCC"
+  },
+  "LUJ119": {
+    "dep_icao": "EGCC",
+    "arr_icao": "KJFK"
+  },
+  "LUJ120": {
+    "dep_icao": "KJFK",
+    "arr_icao": "EGCC"
+  },
+  "LUJ121": {
+    "dep_icao": "EGCC",
+    "arr_icao": "KLAS"
+  },
+  "LUJ122": {
+    "dep_icao": "KLAS",
+    "arr_icao": "EGCC"
+  },
+  "LUJ123": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LOWI"
+  },
+  "LUJ124": {
+    "dep_icao": "LOWI",
+    "arr_icao": "EGCC"
+  },
+  "LUJ125": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EGKB"
+  },
+  "LUJ126": {
+    "dep_icao": "EGKB",
+    "arr_icao": "EGCC"
+  },
+  "LUJ127": {
+    "dep_icao": "EGCC",
+    "arr_icao": "BIKF"
+  },
+  "LUJ128": {
+    "dep_icao": "BIKF",
+    "arr_icao": "EGCC"
+  },
+  "LUJ129": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LIPZ"
+  },
+  "LUJ130": {
+    "dep_icao": "LIPZ",
+    "arr_icao": "EGCC"
+  },
+  "LUJ131": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EGPH"
+  },
+  "LUJ1311": {
+    "dep_icao": "EGPH",
+    "arr_icao": "EKVG"
+  },
+  "LUJ132": {
+    "dep_icao": "EGPH",
+    "arr_icao": "EGCC"
+  },
+  "LUJ1321": {
+    "dep_icao": "EKVG",
+    "arr_icao": "ENBR"
+  },
+  "LUJ133": {
+    "dep_icao": "EGPH",
+    "arr_icao": "BIRK"
+  },
+  "LUJ134": {
+    "dep_icao": "BIRK",
+    "arr_icao": "EGPH"
+  },
+  "LUJ135": {
+    "dep_icao": "EGCC",
+    "arr_icao": "BGGH"
+  },
+  "LUJ136": {
+    "dep_icao": "BGGH",
+    "arr_icao": "EGCC"
+  },
+  "LUJ137": {
+    "dep_icao": "EGCC",
+    "arr_icao": "ESSA"
+  },
+  "LUJ138": {
+    "dep_icao": "ESSA",
+    "arr_icao": "EGCC"
+  },
+  "LUJ139": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LSGS"
+  },
+  "LUJ140": {
+    "dep_icao": "LSGS",
+    "arr_icao": "EGCC"
+  },
+  "LUJ141": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LSZH"
+  },
+  "LUJ142": {
+    "dep_icao": "LSZH",
+    "arr_icao": "EGCC"
+  },
+  "LUJ143": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LSGG"
+  },
+  "LUJ144": {
+    "dep_icao": "LSGG",
+    "arr_icao": "EGCC"
+  },
+  "LUJ145": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LOWW"
+  },
+  "LUJ146": {
+    "dep_icao": "LOWW",
+    "arr_icao": "EGCC"
+  },
+  "LUJ147": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EFHK"
+  },
+  "LUJ148": {
+    "dep_icao": "EFHK",
+    "arr_icao": "EGCC"
+  },
+  "LUJ149": {
+    "dep_icao": "EGCC",
+    "arr_icao": "PANC"
+  },
+  "LUJ150": {
+    "dep_icao": "PANC",
+    "arr_icao": "EGCC"
+  },
+  "LUJ151": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LFLJ"
+  },
+  "LUJ152": {
+    "dep_icao": "LFLJ",
+    "arr_icao": "EGCC"
+  },
+  "LUJ153": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LRBV"
+  },
+  "LUJ154": {
+    "dep_icao": "LRBV",
+    "arr_icao": "EGCC"
+  },
+  "LUJ155": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EKCH"
+  },
+  "LUJ156": {
+    "dep_icao": "EKCH",
+    "arr_icao": "EGCC"
+  },
+  "LUJ157": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EDDB"
+  },
+  "LUJ159": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EPWA"
+  },
+  "LUJ160": {
+    "dep_icao": "EPWA",
+    "arr_icao": "EGCC"
+  },
+  "LUJ161": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LPPT"
+  },
+  "LUJ162": {
+    "dep_icao": "LPPT",
+    "arr_icao": "EGCC"
+  },
+  "LUJ163": {
+    "dep_icao": "EGCC",
+    "arr_icao": "EDDB"
+  },
+  "LUJ164": {
+    "dep_icao": "EDDB",
+    "arr_icao": "EGCC"
+  },
+  "LUJ165": {
+    "dep_icao": "EGCC",
+    "arr_icao": "ENTC"
+  },
+  "LUJ166": {
+    "dep_icao": "ENTC",
+    "arr_icao": "EGCC"
+  },
+  "LUJ167": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LIEE"
+  },
+  "LUJ168": {
+    "dep_icao": "LIEE",
+    "arr_icao": "EGCC"
+  },
+  "LUJ169": {
+    "dep_icao": "EGCC",
+    "arr_icao": "LATI"
+  },
+  "LUJ170": {
+    "dep_icao": "LATI",
+    "arr_icao": "EGCC"
+  },
+  "LUJ1711": {
+    "dep_icao": "EGCC",
+    "arr_icao": "ENBR"
+  },
+  "LUJ1712": {
+    "dep_icao": "ENBR",
+    "arr_icao": "ENTC"
+  },
+  "LUJ1721": {
+    "dep_icao": "ENTC",
+    "arr_icao": "ENBR"
+  },
+  "LUJ1722": {
+    "dep_icao": "ENBR",
+    "arr_icao": "EGCC"
+  },
+  "LUJ173": {
+    "dep_icao": "EGCC",
+    "arr_icao": "CYWG"
+  },
+  "LUJ174": {
+    "dep_icao": "CYWG",
+    "arr_icao": "EGCC"
+  },
+  "LUJ201": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LEPA"
+  },
+  "LUJ202": {
+    "dep_icao": "LEPA",
+    "arr_icao": "LSGG"
+  },
+  "LUJ203": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LFLJ"
+  },
+  "LUJ204": {
+    "dep_icao": "LFLJ",
+    "arr_icao": "LSGG"
+  },
+  "LUJ2041": {
+    "dep_icao": "LFLJ",
+    "arr_icao": "LOWI"
+  },
+  "LUJ205": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LICJ"
+  },
+  "LUJ206": {
+    "dep_icao": "LICJ",
+    "arr_icao": "LSGG"
+  },
+  "LUJ207": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LIEE"
+  },
+  "LUJ208": {
+    "dep_icao": "LIEE",
+    "arr_icao": "LSGG"
+  },
+  "LUJ2081": {
+    "dep_icao": "LIEE",
+    "arr_icao": "LPPT"
+  },
+  "LUJ209": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LOWI"
+  },
+  "LUJ210": {
+    "dep_icao": "LOWI",
+    "arr_icao": "LSGG"
+  },
+  "LUJ211": {
+    "dep_icao": "LSGG",
+    "arr_icao": "EGKB"
+  },
+  "LUJ212": {
+    "dep_icao": "EGKB",
+    "arr_icao": "LSGG"
+  },
+  "LUJ213": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LIML"
+  },
+  "LUJ214": {
+    "dep_icao": "LIML",
+    "arr_icao": "LSGG"
+  },
+  "LUJ215": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LPPT"
+  },
+  "LUJ2151": {
+    "dep_icao": "LPPT",
+    "arr_icao": "LRBS"
+  },
+  "LUJ2152": {
+    "dep_icao": "LPPT",
+    "arr_icao": "LPPD"
+  },
+  "LUJ216": {
+    "dep_icao": "LPPT",
+    "arr_icao": "LSGG"
+  },
+  "LUJ2161": {
+    "dep_icao": "LPPD",
+    "arr_icao": "LPPT"
+  },
+  "LUJ217": {
+    "dep_icao": "LSGG",
+    "arr_icao": "LRBS"
+  },
+  "LUJ218": {
+    "dep_icao": "LRBS",
+    "arr_icao": "LSGG"
+  },
+  "LUF7001": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWOO"
+  },
+  "LUF7002": {
+    "dep_icao": "UWOO",
+    "arr_icao": "UUDD"
+  },
+  "LUF7003": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ULLI"
+  },
+  "LUF7004": {
+    "dep_icao": "ULLI",
+    "arr_icao": "UUDD"
+  },
+  "LUF7005": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UIII"
+  },
+  "LUF7006": {
+    "dep_icao": "UIII",
+    "arr_icao": "UUDD"
+  },
+  "LUF7007": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNKL"
+  },
+  "LUF7008": {
+    "dep_icao": "UNKL",
+    "arr_icao": "UUDD"
+  },
+  "LUF7009": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USSS"
+  },
+  "LUF7010": {
+    "dep_icao": "USSS",
+    "arr_icao": "UUDD"
+  },
+  "LUF7011": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ULMM"
+  },
+  "LUF7012": {
+    "dep_icao": "ULMM",
+    "arr_icao": "UUDD"
+  },
+  "LUF7013": {
+    "dep_icao": "UUDD",
+    "arr_icao": "URSS"
+  },
+  "LUF7014": {
+    "dep_icao": "URSS",
+    "arr_icao": "UUDD"
+  },
+  "LUF7015": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UMKK"
+  },
+  "LUF7016": {
+    "dep_icao": "UMKK",
+    "arr_icao": "UUDD"
+  },
+  "LUF7017": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USRR"
+  },
+  "LUF7018": {
+    "dep_icao": "USRR",
+    "arr_icao": "UUDD"
+  },
+  "LUF7019": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWWW"
+  },
+  "LUF7020": {
+    "dep_icao": "UWWW",
+    "arr_icao": "UUDD"
+  },
+  "LUF7021": {
+    "dep_icao": "UUDD",
+    "arr_icao": "URWW"
+  },
+  "LUF7022": {
+    "dep_icao": "URWW",
+    "arr_icao": "UUDD"
+  },
+  "LUF7023": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ULAA"
+  },
+  "LUF7024": {
+    "dep_icao": "ULAA",
+    "arr_icao": "UUDD"
+  },
+  "LUF7025": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USKK"
+  },
+  "LUF7026": {
+    "dep_icao": "USKK",
+    "arr_icao": "UUDD"
+  },
+  "LUF7027": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USTR"
+  },
+  "LUF7028": {
+    "dep_icao": "USTR",
+    "arr_icao": "UUDD"
+  },
+  "LUF7029": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNOO"
+  },
+  "LUF7030": {
+    "dep_icao": "UNOO",
+    "arr_icao": "UUDD"
+  },
+  "LUF7031": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNEE"
+  },
+  "LUF7032": {
+    "dep_icao": "UNEE",
+    "arr_icao": "UUDD"
+  },
+  "LUF7033": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNBB"
+  },
+  "LUF7034": {
+    "dep_icao": "UNBB",
+    "arr_icao": "UUDD"
+  },
+  "LUF7035": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNBG"
+  },
+  "LUF7036": {
+    "dep_icao": "UNBG",
+    "arr_icao": "UUDD"
+  },
+  "LUF7037": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USRK"
+  },
+  "LUF7038": {
+    "dep_icao": "USRK",
+    "arr_icao": "UUDD"
+  },
+  "LUF7039": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWUU"
+  },
+  "LUF7040": {
+    "dep_icao": "UWUU",
+    "arr_icao": "UUDD"
+  },
+  "LUF7041": {
+    "dep_icao": "UUDD",
+    "arr_icao": "USNN"
+  },
+  "LUF7042": {
+    "dep_icao": "USNN",
+    "arr_icao": "UUDD"
+  },
+  "LUF7043": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UHHH"
+  },
+  "LUF7044": {
+    "dep_icao": "UHHH",
+    "arr_icao": "UUDD"
+  },
+  "LUF7045": {
+    "dep_icao": "UUDD",
+    "arr_icao": "URKG"
+  },
+  "LUF7046": {
+    "dep_icao": "URKG",
+    "arr_icao": "UUDD"
+  },
+  "LUF7047": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UHPP"
+  },
+  "LUF7048": {
+    "dep_icao": "UHPP",
+    "arr_icao": "UUDD"
+  },
+  "LUF7049": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UHWV"
+  },
+  "LUF7050": {
+    "dep_icao": "UHWV",
+    "arr_icao": "UUDD"
+  },
+  "LUF7051": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWSG"
+  },
+  "LUF7052": {
+    "dep_icao": "UWSG",
+    "arr_icao": "UUDD"
+  },
+  "LUF7053": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWKD"
+  },
+  "LUF7054": {
+    "dep_icao": "UWKD",
+    "arr_icao": "UUDD"
+  },
+  "LUF7055": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UWGG"
+  },
+  "LUF7056": {
+    "dep_icao": "UWGG",
+    "arr_icao": "UUDD"
+  },
+  "LUF7057": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNNT"
+  },
+  "LUF7058": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UUDD"
+  },
+  "LUF7059": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ULAA"
+  },
+  "LUF7060": {
+    "dep_icao": "ULAA",
+    "arr_icao": "UUDD"
+  },
+  "LUF7501": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UUDD"
+  },
+  "LUF7502": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UNNT"
+  },
+  "LUF7503": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UIUU"
+  },
+  "LUF7504": {
+    "dep_icao": "UIUU",
+    "arr_icao": "UNNT"
+  },
+  "LUF7505": {
+    "dep_icao": "UNNT",
+    "arr_icao": "ULLI"
+  },
+  "LUF7506": {
+    "dep_icao": "ULLI",
+    "arr_icao": "UNNT"
+  },
+  "LUF7507": {
+    "dep_icao": "UNNT",
+    "arr_icao": "ULAA"
+  },
+  "LUF7508": {
+    "dep_icao": "ULAA",
+    "arr_icao": "UNNT"
+  },
+  "LUF7509": {
+    "dep_icao": "UNNT",
+    "arr_icao": "ULMM"
+  },
+  "LUF7510": {
+    "dep_icao": "ULMM",
+    "arr_icao": "UNNT"
+  },
+  "LUF7511": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UWWW"
+  },
+  "LUF7512": {
+    "dep_icao": "UWWW",
+    "arr_icao": "UNNT"
+  },
+  "LUF7513": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UWKD"
+  },
+  "LUF7514": {
+    "dep_icao": "UWKD",
+    "arr_icao": "UNNT"
+  },
+  "LUF7515": {
+    "dep_icao": "UNNT",
+    "arr_icao": "USPP"
+  },
+  "LUF7516": {
+    "dep_icao": "USPP",
+    "arr_icao": "UNNT"
+  },
+  "LUF7517": {
+    "dep_icao": "UNNT",
+    "arr_icao": "USSS"
+  },
+  "LUF7518": {
+    "dep_icao": "USSS",
+    "arr_icao": "UNNT"
+  },
+  "LUF7519": {
+    "dep_icao": "UNNT",
+    "arr_icao": "USCC"
+  },
+  "LUF7520": {
+    "dep_icao": "USCC",
+    "arr_icao": "UNNT"
+  },
+  "LUF7521": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UNKL"
+  },
+  "LUF7522": {
+    "dep_icao": "UNKL",
+    "arr_icao": "UNNT"
+  },
+  "LUF7523": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UIII"
+  },
+  "LUF7524": {
+    "dep_icao": "UIII",
+    "arr_icao": "UNNT"
+  },
+  "LUF7525": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UEEE"
+  },
+  "LUF7526": {
+    "dep_icao": "UEEE",
+    "arr_icao": "UNNT"
+  },
+  "LUF7527": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UHHH"
+  },
+  "LUF7528": {
+    "dep_icao": "UHHH",
+    "arr_icao": "UNNT"
+  },
+  "LUF7529": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UHWV"
+  },
+  "LUF7530": {
+    "dep_icao": "UHWV",
+    "arr_icao": "UNNT"
+  },
+  "LUF7531": {
+    "dep_icao": "UNNT",
+    "arr_icao": "URSS"
+  },
+  "LUF7532": {
+    "dep_icao": "URSS",
+    "arr_icao": "UNNT"
+  },
+  "LUF7533": {
+    "dep_icao": "UNNT",
+    "arr_icao": "USRK"
+  },
+  "LUF7534": {
+    "dep_icao": "USRK",
+    "arr_icao": "UNNT"
+  },
+  "LUF7535": {
+    "dep_icao": "UNNT",
+    "arr_icao": "USRR"
+  },
+  "LUF7536": {
+    "dep_icao": "USRR",
+    "arr_icao": "UNNT"
+  },
+  "LUF8001": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UMMS"
+  },
+  "LUF8002": {
+    "dep_icao": "UMMS",
+    "arr_icao": "UUDD"
+  },
+  "LUF8003": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UGTB"
+  },
+  "LUF8004": {
+    "dep_icao": "UGTB",
+    "arr_icao": "UUDD"
+  },
+  "LUF8005": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UACC"
+  },
+  "LUF8006": {
+    "dep_icao": "UACC",
+    "arr_icao": "UUDD"
+  },
+  "LUF8007": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UAAA"
+  },
+  "LUF8008": {
+    "dep_icao": "UAAA",
+    "arr_icao": "UUDD"
+  },
+  "LUF8009": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UBBB"
+  },
+  "LUF8010": {
+    "dep_icao": "UBBB",
+    "arr_icao": "UUDD"
+  },
+  "LUF8011": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UTTT"
+  },
+  "LUF8012": {
+    "dep_icao": "UTTT",
+    "arr_icao": "UUDD"
+  },
+  "LUF8013": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UMBB"
+  },
+  "LUF8014": {
+    "dep_icao": "UMBB",
+    "arr_icao": "UUDD"
+  },
+  "LUF8015": {
+    "dep_icao": "UUDD",
+    "arr_icao": "UATE"
+  },
+  "LUF8016": {
+    "dep_icao": "UATE",
+    "arr_icao": "UUDD"
+  },
+  "LUF8501": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UACC"
+  },
+  "LUF8502": {
+    "dep_icao": "UACC",
+    "arr_icao": "UNNT"
+  },
+  "LUF8503": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UBBB"
+  },
+  "LUF8504": {
+    "dep_icao": "UBBB",
+    "arr_icao": "UNNT"
+  },
+  "LUF8505": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UAII"
+  },
+  "LUF8506": {
+    "dep_icao": "UAII",
+    "arr_icao": "UNNT"
+  },
+  "LUF8507": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UTTT"
+  },
+  "LUF8508": {
+    "dep_icao": "UTTT",
+    "arr_icao": "UNNT"
+  },
+  "LUF8509": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UMMS"
+  },
+  "LUF8510": {
+    "dep_icao": "UMMS",
+    "arr_icao": "UNNT"
+  },
+  "LUF8511": {
+    "dep_icao": "UNNT",
+    "arr_icao": "UGTB"
+  },
+  "LUF8512": {
+    "dep_icao": "UGTB",
+    "arr_icao": "UNNT"
+  },
+  "LUF9001": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EPWA"
+  },
+  "LUF9002": {
+    "dep_icao": "EPWA",
+    "arr_icao": "UUDD"
+  },
+  "LUF9003": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EGKK"
+  },
+  "LUF9004": {
+    "dep_icao": "EGKK",
+    "arr_icao": "UUDD"
+  },
+  "LUF9005": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LEBL"
+  },
+  "LUF9006": {
+    "dep_icao": "LEBL",
+    "arr_icao": "UUDD"
+  },
+  "LUF9007": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EDDF"
+  },
+  "LUF9008": {
+    "dep_icao": "EDDF",
+    "arr_icao": "UUDD"
+  },
+  "LUF9009": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LFPO"
+  },
+  "LUF9010": {
+    "dep_icao": "LFPO",
+    "arr_icao": "UUDD"
+  },
+  "LUF9011": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EDDB"
+  },
+  "LUF9012": {
+    "dep_icao": "EDDB",
+    "arr_icao": "UUDD"
+  },
+  "LUF9013": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EKCH"
+  },
+  "LUF9014": {
+    "dep_icao": "EKCH",
+    "arr_icao": "UUDD"
+  },
+  "LUF9015": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ESSA"
+  },
+  "LUF9016": {
+    "dep_icao": "ESSA",
+    "arr_icao": "UUDD"
+  },
+  "LUF9017": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LYBE"
+  },
+  "LUF9018": {
+    "dep_icao": "LYBE",
+    "arr_icao": "UUDD"
+  },
+  "LUF9019": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LGAV"
+  },
+  "LUF9020": {
+    "dep_icao": "LGAV",
+    "arr_icao": "UUDD"
+  },
+  "LUF9021": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LIRF"
+  },
+  "LUF9022": {
+    "dep_icao": "LIRF",
+    "arr_icao": "UUDD"
+  },
+  "LUF9023": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ENGM"
+  },
+  "LUF9024": {
+    "dep_icao": "ENGM",
+    "arr_icao": "UUDD"
+  },
+  "LUF9025": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EYVI"
+  },
+  "LUF9026": {
+    "dep_icao": "EYVI",
+    "arr_icao": "UUDD"
+  },
+  "LUF9027": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EVRA"
+  },
+  "LUF9028": {
+    "dep_icao": "EVRA",
+    "arr_icao": "UUDD"
+  },
+  "LUF9029": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EETN"
+  },
+  "LUF9030": {
+    "dep_icao": "EETN",
+    "arr_icao": "UUDD"
+  },
+  "LUF9031": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LSZH"
+  },
+  "LUF9032": {
+    "dep_icao": "LSZH",
+    "arr_icao": "UUDD"
+  },
+  "LUF9033": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LBSF"
+  },
+  "LUF9034": {
+    "dep_icao": "LBSF",
+    "arr_icao": "UUDD"
+  },
+  "LUF9035": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LHBP"
+  },
+  "LUF9036": {
+    "dep_icao": "LHBP",
+    "arr_icao": "UUDD"
+  },
+  "LUF9037": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LRBS"
+  },
+  "LUF9038": {
+    "dep_icao": "LRBS",
+    "arr_icao": "UUDD"
+  },
+  "LUF9039": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LKPR"
+  },
+  "LUF9040": {
+    "dep_icao": "LKPR",
+    "arr_icao": "UUDD"
+  },
+  "LUF9041": {
+    "dep_icao": "UUDD",
+    "arr_icao": "GCXO"
+  },
+  "LUF9042": {
+    "dep_icao": "GCXO",
+    "arr_icao": "UUDD"
+  },
+  "LUF9043": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EFHK"
+  },
+  "LUF9044": {
+    "dep_icao": "EFHK",
+    "arr_icao": "UUDD"
+  },
+  "LUF9045": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EPGD"
+  },
+  "LUF9046": {
+    "dep_icao": "EPGD",
+    "arr_icao": "UUDD"
+  },
+  "LUF9047": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EGCC"
+  },
+  "LUF9048": {
+    "dep_icao": "EGCC",
+    "arr_icao": "UUDD"
+  },
+  "LUF9049": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LIML"
+  },
+  "LUF9050": {
+    "dep_icao": "LIML",
+    "arr_icao": "UUDD"
+  },
+  "LUF9051": {
+    "dep_icao": "UUDD",
+    "arr_icao": "HESH"
+  },
+  "LUF9052": {
+    "dep_icao": "HESH",
+    "arr_icao": "UUDD"
+  },
+  "LUF9053": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LICJ"
+  },
+  "LUF9054": {
+    "dep_icao": "LICJ",
+    "arr_icao": "UUDD"
+  },
+  "LUF9055": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EFRO"
+  },
+  "LUF9056": {
+    "dep_icao": "EFRO",
+    "arr_icao": "UUDD"
+  },
+  "LUF9057": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ENTC"
+  },
+  "LUF9058": {
+    "dep_icao": "ENTC",
+    "arr_icao": "UUDD"
+  },
+  "LUF9059": {
+    "dep_icao": "UUDD",
+    "arr_icao": "HEGN"
+  },
+  "LUF9060": {
+    "dep_icao": "HEGN",
+    "arr_icao": "UUDD"
+  },
+  "LUF9061": {
+    "dep_icao": "UUDD",
+    "arr_icao": "VNKT"
+  },
+  "LUF9062": {
+    "dep_icao": "VNKT",
+    "arr_icao": "UUDD"
+  },
+  "LUF9063": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EHRD"
+  },
+  "LUF9064": {
+    "dep_icao": "EHRD",
+    "arr_icao": "UUDD"
+  },
+  "LUF9065": {
+    "dep_icao": "UUDD",
+    "arr_icao": "OMDB"
+  },
+  "LUF9066": {
+    "dep_icao": "OMDB",
+    "arr_icao": "UUDD"
+  },
+  "LUF9067": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LTAI"
+  },
+  "LUF9068": {
+    "dep_icao": "LTAI",
+    "arr_icao": "UUDD"
+  },
+  "LUF9069": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LTFM"
+  },
+  "LUF9070": {
+    "dep_icao": "LTFM",
+    "arr_icao": "UUDD"
+  },
+  "LUF9071": {
+    "dep_icao": "UUDD",
+    "arr_icao": "HECA"
+  },
+  "LUF9072": {
+    "dep_icao": "HECA",
+    "arr_icao": "UUDD"
+  },
+  "LUF9073": {
+    "dep_icao": "UUDD",
+    "arr_icao": "OTHH"
+  },
+  "LUF9074": {
+    "dep_icao": "OTHH",
+    "arr_icao": "UUDD"
+  },
+  "LUF9075": {
+    "dep_icao": "UUDD",
+    "arr_icao": "VTSP"
+  },
+  "LUF9076": {
+    "dep_icao": "VTSP",
+    "arr_icao": "UUDD"
+  },
+  "LUF9077": {
+    "dep_icao": "UUDD",
+    "arr_icao": "WSSS"
+  },
+  "LUF9078": {
+    "dep_icao": "WSSS",
+    "arr_icao": "UUDD"
+  },
+  "LUF9079": {
+    "dep_icao": "UUDD",
+    "arr_icao": "RJAA"
+  },
+  "LUF9080": {
+    "dep_icao": "RJAA",
+    "arr_icao": "UUDD"
+  },
+  "LUF9081": {
+    "dep_icao": "UUDD",
+    "arr_icao": "VTBS"
+  },
+  "LUF9082": {
+    "dep_icao": "VTBS",
+    "arr_icao": "UUDD"
+  },
+  "LUF9083": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EKVG"
+  },
+  "LUF9084": {
+    "dep_icao": "EKVG",
+    "arr_icao": "UUDD"
+  },
+  "LUF9085": {
+    "dep_icao": "UUDD",
+    "arr_icao": "LOWW"
+  },
+  "LUF9086": {
+    "dep_icao": "LOWW",
+    "arr_icao": "UUDD"
+  },
+  "LUF9087": {
+    "dep_icao": "UUDD",
+    "arr_icao": "WIII"
+  },
+  "LUF9088": {
+    "dep_icao": "WIII",
+    "arr_icao": "UUDD"
+  },
+  "LUF9089": {
+    "dep_icao": "UUDD",
+    "arr_icao": "EDDL"
+  },
+  "LUF9090": {
+    "dep_icao": "EDDL",
+    "arr_icao": "UUDD"
+  },
+  "LUF9091": {
+    "dep_icao": "UUDD",
+    "arr_icao": "ESNU"
+  },
+  "LUF9092": {
+    "dep_icao": "ESNU",
+    "arr_icao": "UUDD"
+  },
+  "LUF9093": {
+    "dep_icao": "UUDD",
+    "arr_icao": "BIKF"
+  },
+  "LUF9094": {
+    "dep_icao": "BIKF",
+    "arr_icao": "UUDD"
+  },
+  "LUF9501": {
+    "dep_icao": "UNNT",
+    "arr_icao": "ZHHH"
+  },
+  "LUF9502": {
+    "dep_icao": "ZHHH",
+    "arr_icao": "UNNT"
+  },
+  "LUF9503": {
+    "dep_icao": "UNNT",
+    "arr_icao": "LTAI"
+  },
+  "LUF9504": {
+    "dep_icao": "LTAI",
+    "arr_icao": "UNNT"
+  },
+  "LUF9505": {
+    "dep_icao": "UNNT",
+    "arr_icao": "LTFM"
+  },
+  "LUF9506": {
+    "dep_icao": "LTFM",
+    "arr_icao": "UNNT"
+  },
+  "LUF9507": {
+    "dep_icao": "UNNT",
+    "arr_icao": "OMDB"
+  },
+  "LUF9508": {
+    "dep_icao": "OMDB",
+    "arr_icao": "UNNT"
+  },
+  "LUF9510": {
+    "dep_icao": "BGGH",
+    "arr_icao": "UNNT"
+  },
+  "LUF9511": {
+    "dep_icao": "UNNT",
+    "arr_icao": "VTSP"
+  },
+  "LUF9512": {
+    "dep_icao": "VTSP",
+    "arr_icao": "UNNT"
+  },
+  "LUF9513": {
+    "dep_icao": "UNNT",
+    "arr_icao": "KJFK"
+  },
+  "LUF9514": {
+    "dep_icao": "KJFK",
+    "arr_icao": "UNNT"
+  },
+  "LUF9515": {
+    "dep_icao": "UNNT",
+    "arr_icao": "VNKT"
+  },
+  "LUF9516": {
+    "dep_icao": "VNKT",
+    "arr_icao": "UNNT"
+  },
+  "LUF9517": {
+    "dep_icao": "UNNT",
+    "arr_icao": "ZMCK"
+  },
+  "LUF9518": {
+    "dep_icao": "ZMCK",
+    "arr_icao": "UNNT"
+  },
+  "LUF9519": {
+    "dep_icao": "UNNT",
+    "arr_icao": "YSSY"
+  },
+  "LUF9520": {
+    "dep_icao": "YSSY",
+    "arr_icao": "UNNT"
+  },
+  "LUF9521": {
+    "dep_icao": "UNNT",
+    "arr_icao": "KLAX"
+  },
+  "LUF9522": {
+    "dep_icao": "KLAX",
+    "arr_icao": "UNNT"
+  },
+  "LUF9523": {
+    "dep_icao": "UNNT",
+    "arr_icao": "RKSI"
+  },
+  "LUF9524": {
+    "dep_icao": "RKSI",
+    "arr_icao": "UNNT"
+  },
+  "LUF9525": {
+    "dep_icao": "UNNT",
+    "arr_icao": "VRMM"
+  },
+  "LUF9526": {
+    "dep_icao": "VRMM",
+    "arr_icao": "UNNT"
+  }
+}
